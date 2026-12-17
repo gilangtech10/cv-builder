@@ -5,6 +5,14 @@ Build, tailor, and export **ATS-friendly CVs** with AI assistance. All resume da
 
 ![Stack](https://img.shields.io/badge/Next.js-16-black) ![shadcn/ui](https://img.shields.io/badge/UI-shadcn%2Fui-blue)
 
+![CV Builder](.github/assets/banner.webp)
+
+| Builder with live A4 preview | ATS score and job tailoring |
+| --- | --- |
+| ![Editor panels next to a live A4 preview](.github/assets/builder.webp) | ![ATS format checks and keyword match](.github/assets/ats.webp) |
+
+<sub>Screenshots use the built-in sample CV. The person in it is fictional.</sub>
+
 ## Features
 
 | Feature | Where |

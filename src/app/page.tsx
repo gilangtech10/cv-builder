@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useRef, useState } from "react";
@@ -14,6 +15,7 @@ import {
   AlertDialogHeader,
   AlertDialogTitle,
 } from "@/components/ui/alert-dialog";
+import logo from "@/app/icon.png";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -253,7 +255,7 @@ export default function DashboardPage() {
       <header className="flex items-center justify-between gap-3">
         <div>
           <h1 className="flex items-center gap-2 text-2xl font-bold tracking-tight">
-            <Sparkles className="size-6 text-primary" />
+            <Image src={logo} alt="" className="size-8 rounded-md ring-1 ring-foreground/10" />
             AI CV Builder
           </h1>
           <p className="mt-1 text-sm text-muted-foreground">
